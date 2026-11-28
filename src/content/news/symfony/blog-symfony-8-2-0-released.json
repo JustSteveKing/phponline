@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-symfony-8-2-0-released",
+  "title": "Symfony 8.2.0 released",
+  "link": "https://symfony.com/blog/symfony-8-2-0-released?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-11-28T12:15:30.000Z",
+  "content": "<html><head></head><body>Symfony 8.2.0 has just been released.\nCheck the New in Symfony 8.2 posts on this blog to learn about\nthe main features of this new stable release; or check the first beta release announcement\nto get the list of all its new features.\nRead the Symfony upgrade…</body></html>",
+  "source": "Symfony",
+  "author": " Fabien Potencier ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}

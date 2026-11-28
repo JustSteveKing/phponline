@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-new-in-symfony-8-2-serializer-improvements",
+  "title": "New in Symfony 8.2: Serializer Improvements",
+  "link": "https://symfony.com/blog/new-in-symfony-8-2-serializer-improvements?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-11-28T12:28:00.000Z",
+  "content": "<html><head></head><body>The Serializer component turns objects into formats like JSON, XML or CSV\nand back. Symfony 8.2 makes its discriminator maps more flexible, makes\ndenormalization more tolerant of invalid input and lets it understand more of\nthe types that your classes inherit.…</body></html>",
+  "source": "Symfony",
+  "author": " Javier Eguiluz ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}
