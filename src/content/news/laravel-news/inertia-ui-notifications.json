@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/inertia-ui-notifications",
+  "title": "Inertia UI Notifications: Toasts and a Laravel Inbox",
+  "link": "https://laravel-news.com/inertia-ui-notifications?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/Inertia-Notifications-LN.png",
+  "pubDate": "2026-11-29T19:49:12.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/inertia-ui-notifications\"></a></p>\n                                        <hr>\n\n                    <p>Inertia UI Notifications adds toast messages, a notification inbox, web push, and user preferences to Laravel apps using Inertia.js with Vue or React.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/inertia-ui-notifications\">Inertia UI Notifications: Toasts and a Laravel Inbox</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Yannick Lyn Fatt",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}
