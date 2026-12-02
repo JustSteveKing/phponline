@@ -1,0 +1,13 @@
+{
+  "id": "laravel/blog-introducing-laravel-for-rust",
+  "title": "Introducing Laravel Rust",
+  "link": "https://laravel.com/blog/introducing-laravel-for-rust?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T18:15:30.000Z",
+  "content": "<html><head></head><body>Laravel Rust is in beta, with routing, typed validation, models, queues, durable workflows, mail, broadcasting, and Inertia in idiomatic Rust.</body></html>",
+  "source": "laravel",
+  "author": "Taylor Otwell",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel"
+  ]
+}

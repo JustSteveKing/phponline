@@ -1,0 +1,14 @@
+{
+  "id": "laravel/blog-how-cloud-packs-kubernetes-nodes",
+  "title": "How Laravel Cloud packs Kubernetes nodes efficiently",
+  "link": "https://laravel.com/blog/how-cloud-packs-kubernetes-nodes?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T17:27:00.000Z",
+  "content": "<html><head></head><body>Packing pods onto fewer Kubernetes nodes saves us money. Here's how we move your apps without you noticing to keep the platform lean and up-to-date.</body></html>",
+  "source": "laravel",
+  "author": "Sam Rose",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel",
+    "devops"
+  ]
+}

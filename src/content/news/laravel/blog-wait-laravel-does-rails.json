@@ -1,0 +1,14 @@
+{
+  "id": "laravel/blog-wait-laravel-does-rails",
+  "title": "Wait, Laravel Does Rails?",
+  "link": "https://laravel.com/blog/wait-laravel-does-rails?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T18:02:00.000Z",
+  "content": "<html><head></head><body>Rails developer Jeremy Smith spent months putting Laravel Cloud through its paces for Rails apps. Here’s how he approached it, and where things stand.</body></html>",
+  "source": "laravel",
+  "author": "Jeremy Smith",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel",
+    "devops"
+  ]
+}

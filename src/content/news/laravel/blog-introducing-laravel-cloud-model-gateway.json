@@ -1,0 +1,14 @@
+{
+  "id": "laravel/blog-introducing-laravel-cloud-model-gateway",
+  "title": "Introducing Laravel Cloud Model Gateway",
+  "link": "https://laravel.com/blog/introducing-laravel-cloud-model-gateway?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T18:17:00.000Z",
+  "content": "<html><head></head><body>Laravel Cloud Model Gateway is in early access. Mint one key, use any model, and set a budget per key, from the Cloud CLI, the Cloud MCP, or the dashboard.</body></html>",
+  "source": "laravel",
+  "author": "Joe Tannenbaum",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel",
+    "devops"
+  ]
+}

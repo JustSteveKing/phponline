@@ -1,0 +1,13 @@
+{
+  "id": "laravel/blog-a-letter-to-the-laravel-community",
+  "title": "A letter to the Laravel community",
+  "link": "https://laravel.com/blog/a-letter-to-the-laravel-community?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T18:35:00.000Z",
+  "content": "<html><head></head><body>Taylor Otwell on fifteen years of Laravel, why he built Laravel Rust, and why Laravel PHP isn't going anywhere.</body></html>",
+  "source": "laravel",
+  "author": "Taylor Otwell",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel"
+  ]
+}

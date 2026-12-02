@@ -1,0 +1,15 @@
+{
+  "id": "laravel/blog-ruby-on-rails-on-laravel-cloud",
+  "title": "A tale of two communities: Ruby on Rails on Laravel Cloud",
+  "link": "https://laravel.com/blog/ruby-on-rails-on-laravel-cloud?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T18:02:30.000Z",
+  "content": "<html><head></head><body>Laravel Cloud now hosts Ruby on Rails apps, with automatic setup, autoscaling, scale to zero, managed databases, and deploys from your agent.</body></html>",
+  "source": "laravel",
+  "author": "Andrew Culver",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel",
+    "databases",
+    "devops"
+  ]
+}

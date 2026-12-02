@@ -1,0 +1,13 @@
+{
+  "id": "spatie/blog-weve-brought-our-packages-to-rust",
+  "title": "We've brought our packages to Rust",
+  "link": "https://spatie.be/blog/weve-brought-our-packages-to-rust?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T17:57:14.000Z",
+  "content": "<html><head></head><body><p>We've ported a selection of our Laravel and framework-agnostic PHP packages to Rust. Here's why we did it, how AI helped, and what you can try in these early releases.</p>\n\n            </body></html>",
+  "source": "spatie",
+  "author": "Spatie: Blog",
+  "creatorId": "spatie",
+  "tags": [
+    "laravel"
+  ]
+}

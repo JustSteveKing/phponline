@@ -1,0 +1,13 @@
+{
+  "id": "laravel/blog-introducing-laravel-converse-and-agent-kit",
+  "title": "Introducing Laravel Converse and Agent Kit",
+  "link": "https://laravel.com/blog/introducing-laravel-converse-and-agent-kit?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-01T18:07:00.000Z",
+  "content": "<html><head></head><body>Laravel Converse connects your AI agents to Slack, Telegram, GitHub, and the web. Agent Kit gives you a working Laravel agent in one command.</body></html>",
+  "source": "laravel",
+  "author": "Pushpak Chhajed",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel"
+  ]
+}
