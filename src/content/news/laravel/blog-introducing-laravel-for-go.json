@@ -1,0 +1,13 @@
+{
+  "id": "laravel/blog-introducing-laravel-for-go",
+  "title": "Introducing Laravel Go",
+  "link": "https://laravel.com/blog/introducing-laravel-for-go?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-02T18:08:00.000Z",
+  "content": "<html><head></head><body>Laravel Go is in beta, bringing Laravel's routing, validation, models, queues, workflows, mail, and Inertia to Go's net/http and goroutines.</body></html>",
+  "source": "laravel",
+  "author": "Taylor Otwell",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel"
+  ]
+}

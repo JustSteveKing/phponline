@@ -1,0 +1,15 @@
+{
+  "id": "laravel-news/laravel-13-45-0",
+  "title": "Migration Durations and Job Memory Usage in Laravel 13.45",
+  "link": "https://laravel-news.com/laravel-13-45-0?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/laravel-13-featured.png",
+  "pubDate": "2026-12-01T23:46:09.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-13-45-0\"></a></p>\n                                        <hr>\n\n                    <p>Laravel 13.45 adds a migration duration to MigrationEnded, peak memory usage to JobAttempted, batched database cache writes, and stricter SVG validation.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-13-45-0\">Migration Durations and Job Memory Usage in Laravel 13.45</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel",
+    "databases"
+  ]
+}

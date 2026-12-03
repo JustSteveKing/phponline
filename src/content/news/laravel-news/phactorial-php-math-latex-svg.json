@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/phactorial-php-math-latex-svg",
+  "title": "Phactorial: Render LaTeX Math to SVG and PNG in PHP",
+  "link": "https://laravel-news.com/phactorial-php-math-latex-svg?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/Phactorial-LN.png",
+  "pubDate": "2026-12-01T23:43:08.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/phactorial-php-math-latex-svg\"></a></p>\n                                        <hr>\n\n                    <p>Phactorial turns LaTeX and MathML into SVG, PNG, MathML, and Word equations in plain PHP, with Markdown, Blade, and mail examples for Laravel apps.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/phactorial-php-math-latex-svg\">Phactorial: Render LaTeX Math to SVG and PNG in PHP</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Yannick Lyn Fatt",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}
