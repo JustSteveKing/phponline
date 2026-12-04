@@ -1,0 +1,13 @@
+{
+  "id": "spatie/blog-weve-brought-our-packages-to-go",
+  "title": "How we ported our packages to Go after the surprise Laravel Go release",
+  "link": "https://spatie.be/blog/weve-brought-our-packages-to-go?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-03T13:16:05.000Z",
+  "content": "<html><head></head><body><p>Laravel Go dropped by surprise yesterday. The AI workflow we'd built for our Rust packages helped us port 44 packages to Go much faster, with years of PHP code and documentation to work from.</p>\n\n            </body></html>",
+  "source": "spatie",
+  "author": "Spatie: Blog",
+  "creatorId": "spatie",
+  "tags": [
+    "laravel"
+  ]
+}

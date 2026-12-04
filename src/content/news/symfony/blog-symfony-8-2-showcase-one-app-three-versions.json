@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-symfony-8-2-showcase-one-app-three-versions",
+  "title": "Symfony 8.2 Showcase: One App, Three Versions",
+  "link": "https://symfony.com/blog/symfony-8-2-showcase-one-app-three-versions?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-03T10:45:00.000Z",
+  "content": "<html><head></head><body>Symfony 8.2 was released on November 28. The New in Symfony 8.2 series\npresented its features one at a time. This post looks at them together,\nin a complete application, and measures what they change.\nThe Symfony Showcase is a conference website: a call for…</body></html>",
+  "source": "Symfony",
+  "author": " Nicolas Grekas ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}

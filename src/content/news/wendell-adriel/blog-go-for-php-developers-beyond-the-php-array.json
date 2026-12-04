@@ -1,0 +1,11 @@
+{
+  "id": "wendell-adriel/blog-go-for-php-developers-beyond-the-php-array",
+  "title": "Go for PHP Developers: Beyond the PHP Array",
+  "link": "https://wendelladriel.com/blog/go-for-php-developers-beyond-the-php-array?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-03T00:00:00.000Z",
+  "content": "<html><head></head><body>Learn when to use Go arrays, slices, and maps through familiar PHP concepts. Explore append, length and capacity, shared slice storage, and missing versus zero values in an ordered publishing report.</body></html>",
+  "source": "wendell-adriel",
+  "author": "Wendell Adriel <contact@wendelladriel.com>",
+  "creatorId": "wendell-adriel",
+  "tags": []
+}

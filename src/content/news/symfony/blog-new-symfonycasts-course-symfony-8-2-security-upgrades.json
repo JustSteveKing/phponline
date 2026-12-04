@@ -1,0 +1,14 @@
+{
+  "id": "symfony/blog-new-symfonycasts-course-symfony-8-2-security-upgrades",
+  "title": "New SymfonyCasts Course: Symfony 8.2 Security Upgrades",
+  "link": "https://symfony.com/blog/new-symfonycasts-course-symfony-8-2-security-upgrades?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-03T08:02:00.000Z",
+  "content": "<html><head></head><body>Symfony 8.2 is shaping up to be one of the biggest Symfony releases ever!\nIt's packed with new features and improvements across the framework, and\nsecurity is no exception.\n\nThat's what we're exploring in our latest SymfonyCasts course - and it's\ncompletely…</body></html>",
+  "source": "Symfony",
+  "author": " Kevin Bond ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony",
+    "security"
+  ]
+}

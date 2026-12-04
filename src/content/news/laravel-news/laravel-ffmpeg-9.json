@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-ffmpeg-9",
+  "title": "Laravel FFmpeg 9: Encode Video and Stream HLS and DASH",
+  "link": "https://laravel-news.com/laravel-ffmpeg-9?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/Laravel-FFMpeg-9-LN.png",
+  "pubDate": "2026-11-29T19:41:30.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-ffmpeg-9\"></a></p>\n                                        <hr>\n\n                    <p>Laravel FFmpeg 9 is a rewrite that drops PHP-FFMpeg. Encode video with named arguments, publish HLS and DASH streams, and queue conversions.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-ffmpeg-9\">Laravel FFmpeg 9: Encode Video and Stream HLS and DASH</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Yannick Lyn Fatt",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "id": "laravel/blog-laravel-march-product-updates",
-  "title": "Laravel March Product Updates",
+  "title": "Laravel March product updates",
   "link": "https://laravel.com/blog/laravel-march-product-updates?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
   "pubDate": "2026-04-01T22:26:00.000Z",
   "content": "<html><head></head><body>March was a big month for product updates. Laravel 13 brings first-party AI tooling to the framework, Laravel Cloud now has a free trial with no credit card required, and Forge adds managed PostgreSQL...</body></html>",
