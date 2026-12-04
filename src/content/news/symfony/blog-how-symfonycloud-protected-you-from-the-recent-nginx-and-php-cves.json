@@ -1,0 +1,15 @@
+{
+  "id": "symfony/blog-how-symfonycloud-protected-you-from-the-recent-nginx-and-php-cves",
+  "title": "How SymfonyCloud protected you from the recent nginx and PHP CVEs",
+  "link": "https://symfony.com/blog/how-symfonycloud-protected-you-from-the-recent-nginx-and-php-cves?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-04T14:30:00.000Z",
+  "content": "<html><head></head><body>How SymfonyCloud protected you from the recent nginx and PHP CVEs\nIn the last six weeks, two pieces of the stack behind every SymfonyCloud app\nshipped serious security releases: PHP on October 21, fixing two remote code\nexecution flaws nicknamed \"PHP2Shell\",…</body></html>",
+  "source": "Symfony",
+  "author": " Nicolas Grekas ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony",
+    "security",
+    "devops"
+  ]
+}

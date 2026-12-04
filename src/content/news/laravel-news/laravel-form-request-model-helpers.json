@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-form-request-model-helpers",
+  "title": "Load Eloquent Models From Form Request Input in Laravel",
+  "link": "https://laravel-news.com/laravel-form-request-model-helpers?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/laravel-form-request-model-helpers-featured.png",
+  "pubDate": "2026-11-29T20:12:34.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-form-request-model-helpers\"></a></p>\n                                        <hr>\n\n                    <p>Laravel form requests now have model(), modelOrFail(), and models() helpers that load Eloquent models from IDs in the input, with optional query scoping.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-form-request-model-helpers\">Load Eloquent Models From Form Request Input in Laravel</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}
