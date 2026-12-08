@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/progress-laravel-job-tracking",
+  "title": "Progress: Track Laravel Jobs and Item History",
+  "link": "https://laravel-news.com/progress-laravel-job-tracking?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/Progress-LN.png",
+  "pubDate": "2026-12-07T01:47:56.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/progress-laravel-job-tracking\"></a></p>\n                                        <hr>\n\n                    <p>Progress tracks Laravel jobs and imports with Eloquent models. Count processed records, inspect failures, and let the package manage job status.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/progress-laravel-job-tracking\">Progress: Track Laravel Jobs and Item History</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Yannick Lyn Fatt",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}

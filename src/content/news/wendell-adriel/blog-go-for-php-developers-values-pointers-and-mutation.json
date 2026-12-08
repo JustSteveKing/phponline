@@ -1,0 +1,11 @@
+{
+  "id": "wendell-adriel/blog-go-for-php-developers-values-pointers-and-mutation",
+  "title": "Go for PHP Developers: Values, Pointers, and Mutation",
+  "link": "https://wendelladriel.com/blog/go-for-php-developers-values-pointers-and-mutation?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-08T00:00:00.000Z",
+  "content": "<html><head></head><body>Learn what Go copies, what stays shared, and when to pass a pointer. Compare PHP object assignment and references with Go struct copies as you build preview and publish operations.</body></html>",
+  "source": "wendell-adriel",
+  "author": "Wendell Adriel <contact@wendelladriel.com>",
+  "creatorId": "wendell-adriel",
+  "tags": []
+}
