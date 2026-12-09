@@ -3,7 +3,7 @@
   "title": "Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs",
   "link": "https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
   "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/fuse-rust-go-thumbnail.png",
-  "pubDate": "2026-12-07T13:34:25.000Z",
+  "pubDate": "2026-12-07T14:00:00.000Z",
   "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs\"></a></p>\n                                        <hr>\n\n                    <p>Fuse, the circuit breaker for Laravel queue jobs, now runs on Laravel Rust and Laravel Go. When an API goes down, the circuit opens and your queue keeps moving.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/fuse-for-laravel-rust-and-laravel-go-circuit-breakers-for-queue-jobs\">Fuse for Laravel Rust and Laravel Go: Circuit Breakers for Queue Jobs</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
   "source": "laravel-news",
   "author": "Harris Raftopoulos",
