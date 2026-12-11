@@ -1,0 +1,14 @@
+{
+  "id": "rfc/message-133353",
+  "title": "DTLS support in ext/openssl",
+  "link": "https://externals.io/message/133353?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-10T09:45:21.000Z",
+  "content": "<html><head></head><body>[RFC] DTLS support in ext/openssl</body></html>",
+  "source": "rfc",
+  "author": "#externals - Latest RFC Threads",
+  "status": "RFC",
+  "creatorId": "internals",
+  "tags": [
+    "internals"
+  ]
+}

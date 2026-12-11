@@ -1,0 +1,14 @@
+{
+  "id": "juststeveking/articles-laravel-go-validation-errors-as-problem-details",
+  "title": "Laravel Go's validation errors, as problem details",
+  "link": "https://www.juststeveking.com/articles/laravel-go-validation-errors-as-problem-details/?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-10T00:00:00.000Z",
+  "content": "<html><head></head><body>Laravel Go is a brand new framework, and its API errors still come back in Laravel's old shape. Here's what that costs a client, and the one function that makes them RFC 9457 problem details.</body></html>",
+  "source": "juststeveking",
+  "author": "Steve McDougall — Articles",
+  "creatorId": "juststeveking",
+  "tags": [
+    "laravel",
+    "internals"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-dimensions-rule-svg",
+  "title": "Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default",
+  "link": "https://laravel-news.com/laravel-dimensions-rule-svg?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://picperf.io/https://laravelnews.s3.amazonaws.com/featured-images/laravel-dimensions-rule-svg-featured.png",
+  "pubDate": "2026-12-10T14:00:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-dimensions-rule-svg\"></a></p>\n                                        <hr>\n\n                    <p>Laravel's dimensions validation rule no longer passes SVG uploads unless another rule allows SVG. See which rules allow it and what to check when you upgrade.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-dimensions-rule-svg\">Laravel PHP's dimensions Rule Now Rejects SVG Uploads by Default</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}
