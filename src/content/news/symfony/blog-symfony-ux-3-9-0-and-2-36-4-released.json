@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-symfony-ux-3-9-0-and-2-36-4-released",
+  "title": "Symfony UX 3.9.0 and 2.36.4 released",
+  "link": "https://symfony.com/blog/symfony-ux-3-9-0-and-2-36-4-released?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-11T11:14:00.000Z",
+  "content": "<html><head></head><body>Symfony UX 3.9.0 and 2.36.4 are out. Most of the work went into two areas:\nhardening the packages that answer HTTP requests, and the UX Toolkit, which\ngets two new kits. Symfony UX 2.36.4 only ships the hardening fixes.\n\nHardening Across the Packages…</body></html>",
+  "source": "Symfony",
+  "author": " Hugo Alliaume ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}

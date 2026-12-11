@@ -1,0 +1,13 @@
+{
+  "id": "foundation/blog-2026-12-11-php-devroom-at-fosdem-2027",
+  "title": "PHP Devroom at FOSDEM for the First Time Since 2019",
+  "link": "https://thephp.foundation/blog/2026/12/11/php-devroom-at-fosdem-2027/?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-11T00:00:00.000Z",
+  "content": "<html><head></head><body><p>It's been a while since there has been a dedicated devroom for PHP at FOSDEM, so we're very glad to be back! Given the events of 2026, and with open source security in the spotlight more than ever, we decided to build a schedule around this theme and invite expert speakers to share knowledge and connect with the community.</p>\n\n<p>The event details for the PHP devroom are:</p>\n\n<ul>\n<li>Date: Sunday, January 31, 2027</li>\n<li>Time: 9:00 am - 12:45 pm</li>\n<li>Location: ULB Solbosch Campus, Av. F. D. Roosevelt 50, 1050 Brussels, Belgium</li>\n<li>Room: AY2.112</li>\n<li>Cost: Free</li>\n<li>Schedule: <a href=\"https://fosdem.org/2027/schedule/track/php/\">https://fosdem.org/2027/schedule/track/php/</a></li>\n<li>Live-streaming: Available</li>\n</ul>\n\n<p>If you have not been to FOSDEM before, it's an experience like no other. As one of the largest and oldest open source conferences in Europe, it attracts roughly 10,000 people. It is a free event, and with 77 different tracks, there is something for just about everyone. Tracks are spread across the university campus and held in classrooms, so many people pick a track and stick with it, but you do not have to register for any of them, and you can float about as you see fit. Every track is also live-streamed for those who can't attend in person.</p>\n\n<p>There are also dozens of events before and after, called <a href=\"https://fosdem.org/2027/fringe/\">FOSDEM Fringe</a>, which we also recommend you check out if you're able to extend your trip. These events are still being added, so be sure to check back often.</p>\n\n<p>If you'd like more information about FOSDEM, please visit their <a href=\"https://fosdem.org/2027/\">website</a>, and if you have questions about the PHP dev room specifically, feel free to join us on <a href=\"https://discord.phpc.social/\">Discord</a>. We can't wait to see you in Brussels!</p>\n</body></html>",
+  "source": "foundation",
+  "author": "The PHP Foundation",
+  "creatorId": "the-php-foundation",
+  "tags": [
+    "security"
+  ]
+}
