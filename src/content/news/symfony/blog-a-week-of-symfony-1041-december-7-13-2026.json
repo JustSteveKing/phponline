@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-a-week-of-symfony-1041-december-7-13-2026",
+  "title": "A Week of Symfony #1041",
+  "link": "https://symfony.com/blog/a-week-of-symfony-1041-december-7-13-2026?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-13T08:10:00.000Z",
+  "content": "<html><head></head><body>This week, Symfony 7.4.26, 8.1.14, and 8.2.1 maintenance versions were released, along with Symfony UX 3.9.0 and 2.36.4. We also announced the results and winners of the Symfony AI &amp; MCP Hackathon. Meanwhile, the upcoming Symfony 8.3 version added a csrf_input_field()…</body></html>",
+  "source": "Symfony",
+  "author": " Javier Eguiluz ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}

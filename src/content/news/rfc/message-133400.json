@@ -1,0 +1,14 @@
+{
+  "id": "rfc/message-133400",
+  "title": "grapheme_trim, grapheme_ltrim, grapheme_rtrim",
+  "link": "https://externals.io/message/133400?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-13T19:17:43.000Z",
+  "content": "<html><head></head><body>[Pre-RFC] grapheme_trim(), grapheme_ltrim(), grapheme_rtrim()</body></html>",
+  "source": "rfc",
+  "author": "#externals - Latest RFC Threads",
+  "status": "RFC",
+  "creatorId": "internals",
+  "tags": [
+    "internals"
+  ]
+}
