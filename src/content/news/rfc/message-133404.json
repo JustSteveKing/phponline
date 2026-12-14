@@ -1,0 +1,14 @@
+{
+  "id": "rfc/message-133404",
+  "title": "array_transpose",
+  "link": "https://externals.io/message/133404?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-14T07:58:25.000Z",
+  "content": "<html><head></head><body>[RFC] array_transpose()</body></html>",
+  "source": "rfc",
+  "author": "#externals - Latest RFC Threads",
+  "status": "RFC",
+  "creatorId": "internals",
+  "tags": [
+    "internals"
+  ]
+}
