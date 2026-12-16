@@ -1,0 +1,14 @@
+{
+  "id": "symfony/blog-symfony-ux-3-9-1-and-2-36-5-released",
+  "title": "Symfony UX 3.9.1 and 2.36.5 released",
+  "link": "https://symfony.com/blog/symfony-ux-3-9-1-and-2-36-5-released?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-16T10:41:00.000Z",
+  "content": "<html><head></head><body>Symfony UX 3.9.1 and 2.36.5 are out. They are security releases: together they\nfix 29 security advisories across ten packages, one of high severity,\nthirteen medium and fifteen low. Version 2.36.5 fixes 19 of them. Version 3.9.1\nfixes the ones that affect…</body></html>",
+  "source": "Symfony",
+  "author": " Hugo Alliaume ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony",
+    "security"
+  ]
+}
