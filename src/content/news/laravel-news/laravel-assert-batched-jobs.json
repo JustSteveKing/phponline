@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-assert-batched-jobs",
+  "title": "Test Batched Jobs in Laravel PHP With assertBatchedJob",
+  "link": "https://laravel-news.com/laravel-assert-batched-jobs?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-assert-batched-jobs-featured.png",
+  "pubDate": "2026-12-17T13:45:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-assert-batched-jobs\"></a></p>\n                                        <hr>\n\n                    <p>Use Bus::assertBatchedJob() in Laravel PHP to test which jobs were batched, how many, and with what data, without reading the batch by index.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-assert-batched-jobs\">Test Batched Jobs in Laravel PHP With assertBatchedJob()</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}

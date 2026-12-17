@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-ai-interrupted-streams",
+  "title": "Handling Interrupted Streams in the Laravel AI SDK",
+  "link": "https://laravel-news.com/laravel-ai-interrupted-streams?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-ai-interrupted-streams-nrvywhpb.jpg",
+  "pubDate": "2026-12-17T14:00:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-ai-interrupted-streams\"></a></p>\n                                        <hr>\n\n                    <p>Keep partial replies visible when an AI stream cuts out. Build a Laravel chat that marks interrupted Claude replies and test it with Http::fake().</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-ai-interrupted-streams\">Handling Interrupted Streams in the Laravel AI SDK</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Yannick Lyn Fatt",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}

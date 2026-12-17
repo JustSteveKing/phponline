@@ -1,0 +1,11 @@
+{
+  "id": "wendell-adriel/blog-go-for-php-developers-structs-methods-and-composition",
+  "title": "Go for PHP Developers: Structs, Methods, and Composition",
+  "link": "https://wendelladriel.com/blog/go-for-php-developers-structs-methods-and-composition?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-17T00:00:00.000Z",
+  "content": "<html><head></head><body>Build the same publishing workflow in PHP and Go. Compare classes with structs, choose receivers for previews and publishing, and see how Go embedding differs from PHP inheritance.</body></html>",
+  "source": "wendell-adriel",
+  "author": "Wendell Adriel <contact@wendelladriel.com>",
+  "creatorId": "wendell-adriel",
+  "tags": []
+}
