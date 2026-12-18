@@ -1,0 +1,14 @@
+{
+  "id": "laravel/blog-post-quantum-cryptography-at-laravel-where-we-stand",
+  "title": "Post-quantum cryptography at Laravel: where we stand",
+  "link": "https://laravel.com/blog/post-quantum-cryptography-at-laravel-where-we-stand?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-14T19:56:00.000Z",
+  "content": "<html><head></head><body>Where Laravel Cloud, Forge, Vapor, Envoyer and Nightwatch stand on post-quantum cryptography, what we're changing and what you need to do (usually nothing).</body></html>",
+  "source": "laravel",
+  "author": "André Valentin",
+  "creatorId": "laravel",
+  "tags": [
+    "laravel",
+    "devops"
+  ]
+}
