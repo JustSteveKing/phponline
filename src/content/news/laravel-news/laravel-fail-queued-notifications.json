@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-fail-queued-notifications",
+  "title": "Fail Queued Notifications Without Retries in Laravel PHP",
+  "link": "https://laravel-news.com/laravel-fail-queued-notifications?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-fail-queued-notifications-featured.png",
+  "pubDate": "2026-12-18T14:00:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-fail-queued-notifications\"></a></p>\n                                        <hr>\n\n                    <p>Use the FailOnException middleware on queued notifications in Laravel PHP to stop retries on permanent errors and keep them for temporary ones.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-fail-queued-notifications\">Fail Queued Notifications Without Retries in Laravel PHP</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}
