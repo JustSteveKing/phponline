@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-twig-3-32-0-released",
+  "title": "Twig 3.32.0 released",
+  "link": "https://symfony.com/blog/twig-3-32-0-released?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-19T18:49:00.000Z",
+  "content": "<html><head></head><body>Twig 3.32.0 is out. It adds a new twig/clock-extra package whose now()\nand today() functions read the clock of your application, strict true\nand false tests, and a way to find where a block of a BlockChain is\ndefined. It also comes with a long list of bug…</body></html>",
+  "source": "Symfony",
+  "author": " Fabien Potencier ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}
