@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-a-week-of-symfony-1042-december-14-20-2026",
+  "title": "A Week of Symfony #1042",
+  "link": "https://symfony.com/blog/a-week-of-symfony-1042-december-14-20-2026?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-20T08:31:00.000Z",
+  "content": "<html><head></head><body>This week, Symfony 5.4.59, 6.4.53, 7.4.27, 8.1.15, and 8.2.2 maintenance versions were released, along with Symfony UX 3.9.1 and 2.36.5. Meanwhile, the upcoming Symfony 8.3 version added a #[RedirectFrom] attribute to the Routing component, allowed selecting…</body></html>",
+  "source": "Symfony",
+  "author": " Javier Eguiluz ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}
