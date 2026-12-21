@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-rust-watchlist-sign-in",
+  "title": "Protect Your Laravel Rust Watchlist with Sign-In",
+  "link": "https://laravel-news.com/laravel-rust-watchlist-sign-in?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/Sign in to your release watchlist-LN.png",
+  "pubDate": "2026-12-21T14:00:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-rust-watchlist-sign-in\"></a></p>\n                                        <hr>\n\n                    <p>Add session sign-in to a Laravel Rust watchlist. Keep releases public, protect the add and remove routes, and test both guest and signed-in access.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-rust-watchlist-sign-in\">Protect Your Laravel Rust Watchlist with Sign-In (Part 3)</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Yannick Lyn Fatt",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "juststeveking/articles-rules-for-sdks-you-can-cite-in-a-code-review",
+  "title": "Rules for SDKs You Can Cite in a Code Review",
+  "link": "https://www.juststeveking.com/articles/rules-for-sdks-you-can-cite-in-a-code-review/?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-21T00:00:00.000Z",
+  "content": "<html><head></head><body>The SDK Guidelines are numbered rules for building API client SDKs in any language, starting with errors, retries and pagination. Why they exist, how to use them, and what they look like in PHP.</body></html>",
+  "source": "juststeveking",
+  "author": "Steve McDougall — Articles",
+  "creatorId": "juststeveking",
+  "tags": []
+}
