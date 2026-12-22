@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-symfony-the-fast-track-now-for-symfony-8-2",
+  "title": "Symfony: The Fast Track, now for Symfony 8.2",
+  "link": "https://symfony.com/blog/symfony-the-fast-track-now-for-symfony-8-2?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-22T08:26:00.000Z",
+  "content": "<html><head></head><body>Six months ago, I announced the Symfony 8.1 edition of \"The Fast Track\", the\nmost ambitious rewrite of the book since 2019. Today, the book moves to\nSymfony 8.2.\nDon't expect another rewrite. The guestbook did not change, and most chapters\ndid not need to.…</body></html>",
+  "source": "Symfony",
+  "author": " Fabien Potencier ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}
