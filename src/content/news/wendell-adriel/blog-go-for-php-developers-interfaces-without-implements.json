@@ -1,0 +1,11 @@
+{
+  "id": "wendell-adriel/blog-go-for-php-developers-interfaces-without-implements",
+  "title": "Go for PHP Developers: Interfaces Without Implements",
+  "link": "https://wendelladriel.com/blog/go-for-php-developers-interfaces-without-implements?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-22T00:00:00.000Z",
+  "content": "<html><head></head><body>Start from a PHP contract, then let a Go type satisfy an interface without declaring it. Add a dry run to a publisher, pass dependencies from main, and see how pointer receivers and nil affect interfaces.</body></html>",
+  "source": "wendell-adriel",
+  "author": "Wendell Adriel <contact@wendelladriel.com>",
+  "creatorId": "wendell-adriel",
+  "tags": []
+}

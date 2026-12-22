@@ -1,0 +1,11 @@
+{
+  "id": "laravel/blog-the-events-team-built-the-laracon-ticketing-system",
+  "title": "The events team built the Laracon ticketing system",
+  "link": "https://laravel.com/blog/the-events-team-built-the-laracon-ticketing-system?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-22T15:00:00.000Z",
+  "content": "<html><head></head><body>Two field marketers replaced Ticket Tailor with their own Laracon ticketing platform, built in Amp, with shareable badges, self-serve team tickets, and attendee-first data.</body></html>",
+  "source": "laravel",
+  "author": "Abby Gilson",
+  "creatorId": "laravel",
+  "tags": []
+}

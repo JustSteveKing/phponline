@@ -1,0 +1,15 @@
+{
+  "id": "laravel-news/pest-5-5-0",
+  "title": "Combined Coverage for Sharded Test Runs in Pest v5.5",
+  "link": "https://laravel-news.com/pest-5-5-0?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/pest-5-featured.png",
+  "pubDate": "2026-12-22T13:45:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/pest-5-5-0\"></a></p>\n                                        <hr>\n\n                    <p>Pest v5.5.0 merges code coverage from sharded CI runs into one report, starts the slowest files first in parallel runs, and adds XML schema and float checks.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/pest-5-5-0\">Combined Coverage for Sharded Test Runs in Pest v5.5</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel",
+    "testing"
+  ]
+}
