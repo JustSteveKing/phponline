@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-prevent-stray-sleeping",
+  "title": "Prevent Stray Sleeps in Laravel PHP Tests",
+  "link": "https://laravel-news.com/laravel-prevent-stray-sleeping?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-prevent-stray-sleeping-featured.png",
+  "pubDate": "2026-12-25T14:00:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-prevent-stray-sleeping\"></a></p>\n                                        <hr>\n\n                    <p>Sleep::preventStraySleeping() makes Laravel PHP tests throw when code sleeps without a fake, so retries, locks, and login checks stop slowing your suite.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-prevent-stray-sleeping\">Prevent Stray Sleeps in Laravel PHP Tests</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}
