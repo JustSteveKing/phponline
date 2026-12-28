@@ -1,0 +1,13 @@
+{
+  "id": "symfony/blog-symfony-2026-year-in-review",
+  "title": "Symfony 2026 Year in Review",
+  "link": "https://symfony.com/blog/symfony-2026-year-in-review?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-28T10:52:00.000Z",
+  "content": "<html><head></head><body>2026 was a year like no other for Symfony. We merged more pull requests and\nfixed more bugs than in any other year. This is a summary of what we achieved\ntogether, with the usual highlights and stats.\n\n2026 in Numbers…</body></html>",
+  "source": "Symfony",
+  "author": " Javier Eguiluz ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony"
+  ]
+}
