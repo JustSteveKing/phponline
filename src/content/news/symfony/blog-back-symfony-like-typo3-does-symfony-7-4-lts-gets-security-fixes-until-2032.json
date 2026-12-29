@@ -1,0 +1,14 @@
+{
+  "id": "symfony/blog-back-symfony-like-typo3-does-symfony-7-4-lts-gets-security-fixes-until-2032",
+  "title": "Back Symfony Like TYPO3 Does: Symfony 7.4 LTS Gets Security Fixes Until 2032",
+  "link": "https://symfony.com/blog/back-symfony-like-typo3-does-symfony-7-4-lts-gets-security-fixes-until-2032?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "pubDate": "2026-12-29T12:30:00.000Z",
+  "content": "<html><head></head><body>On December 16, we published 105 security advisories at once: 76 for Symfony\nand 29 for Symfony UX. From 2016 to 2025, we published 58 advisories for all\nSymfony and Twig packages. That's ten years. This year alone, we published more\nthan 220.\nIf your company…</body></html>",
+  "source": "Symfony",
+  "author": " Nicolas Grekas ",
+  "creatorId": "symfony",
+  "tags": [
+    "symfony",
+    "security"
+  ]
+}
