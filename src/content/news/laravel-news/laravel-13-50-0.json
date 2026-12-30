@@ -1,0 +1,14 @@
+{
+  "id": "laravel-news/laravel-13-50-0",
+  "title": "OPcache Preloading and bootConsole in Laravel PHP 13.50",
+  "link": "https://laravel-news.com/laravel-13-50-0?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/laravel-13-featured.png",
+  "pubDate": "2026-12-30T14:00:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-13-50-0\"></a></p>\n                                        <hr>\n\n                    <p>Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test suites.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-13-50-0\">OPcache Preloading and bootConsole() in Laravel PHP 13.50</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel"
+  ]
+}
