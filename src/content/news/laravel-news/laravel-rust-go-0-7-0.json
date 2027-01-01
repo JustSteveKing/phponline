@@ -1,0 +1,15 @@
+{
+  "id": "laravel-news/laravel-rust-go-0-7-0",
+  "title": "Laravel Rust and Go v0.7: Two-Factor Auth and API Tokens",
+  "link": "https://laravel-news.com/laravel-rust-go-0-7-0?utm_source=phponline.dev&utm_medium=referral&utm_campaign=phponline.dev",
+  "coverImage": "https://cdn.laravel-news.com/cdn-cgi/image/format=auto/https://laravelnews.s3.amazonaws.com/featured-images/mBE3XlnNywni0E1qZSTBdqMWBZBypulaQaZPbyWJ.png",
+  "pubDate": "2027-01-01T14:00:00.000Z",
+  "content": "<html><head></head><body><p><a href=\"https://laravel-news.com/laravel-rust-go-0-7-0\"></a></p>\n                                        <hr>\n\n                    <p>Laravel Rust and Laravel Go 0.6 and 0.7 add two-factor authentication, personal access tokens, password confirmation, and Vite assets from a CDN.</p>\n\n                    <p>The post <a href=\"https://laravel-news.com/laravel-rust-go-0-7-0\">Laravel Rust and Go v0.7: Two-Factor Auth and API Tokens</a> appeared first on <a href=\"https://laravel-news.com\">Laravel News</a>.</p>\n                    <p>Join the <a href=\"https://laravel-news.com/newsletter\">Laravel Newsletter</a> to get <a href=\"https://laravel-news.com\">Laravel</a> articles like this directly in your inbox.</p>\n\n                    </body></html>",
+  "source": "laravel-news",
+  "author": "Paul Redmond",
+  "creatorId": "laravel-news",
+  "tags": [
+    "laravel",
+    "security"
+  ]
+}
